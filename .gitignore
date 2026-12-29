@@ -1,0 +1,49 @@
+# Gradle & Kotlin
+.gradle/
+.kotlin/
+build/
+**/build/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local SDK & machine-specific config
+local.properties
+
+# Android build outputs & signing secrets
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.jks
+*.keystore
+keystore.properties
+
+# OAuth / Firebase / Env secrets (do not commit)
+google-services.json
+GoogleService-Info.plist
+client_secret*.json
+.env
+.env.*
+
+# Logs & OS junk
+*.log
+hs_err_pid*
+replay_pid*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Profiler & screenshots
+*.hprof
+*.trace
